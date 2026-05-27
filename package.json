@@ -1,0 +1,62 @@
+{
+  "publisher": "vibecoded",
+  "name": "mallu-error",
+  "displayName": "Mallu Error",
+  "description": "Shows meme popups for syntax errors, logical warnings, and exception-like diagnostics.",
+  "version": "0.0.1",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vibecoded/mallu-error"
+  },
+  "keywords": [
+    "errors",
+    "diagnostics",
+    "meme",
+    "exceptions",
+    "warnings"
+  ],
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "workspaceContains:media/*"
+  ],
+  "icon": "media/icon.png",
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "mallu-error.helloWorld",
+        "title": "Mallu Error: Show Message"
+      },
+      {
+        "command": "mallu-error.showRandomMeme",
+        "title": "Mallu Error: Show Random Meme"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.90.0",
+    "@types/glob": "^8.1.0",
+    "@types/node": "20.x",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "vsce": "^2.15.0",
+    "typescript": "^5.3.3"
+  }
+}
