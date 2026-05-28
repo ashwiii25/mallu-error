@@ -70,7 +70,7 @@ code --install-extension ./mallu-error-0.0.1.vsix
 3. Login from terminal:
 
 ```bash
-npx vsce login vibecoded
+npx vsce login ashwiii25
 ```
 
 4. Publish:
